@@ -1,5 +1,4 @@
-import unittestfromcalculator
-import add, subtract, multiply, divide
+from test_substract import add, subtract, multiply, divide
 
 class TestCalculator(unittest.TestCase):
     # ── 덧셈 테스트 ──────────────────────────
